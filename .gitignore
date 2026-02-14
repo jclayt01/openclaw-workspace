@@ -1,0 +1,43 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Node artifacts
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build/output artifacts
+dist/
+build/
+coverage/
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# Runtime data and logs
+logs/
+reports/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.bak
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Nested standalone project repos (managed independently)
+FinTrack/
+fintrack-pwa/
+n8n-automation/
+shiftsync/
+deploymentapp/
